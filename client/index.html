@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سیستم فارم</title>
+<style>
+body{font-family:sans-serif;background:#f5f5f5;padding:20px}
+.box{max-width:400px;margin:auto;background:#fff;padding:20px;border-radius:10px}
+button{padding:10px;width:100%;margin-top:10px}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>ورود</h2>
+<input id="login-user" placeholder="نام کاربری"><br><br>
+<input id="login-pass" type="password" placeholder="رمز"><br>
+<button onclick="login()">ورود</button>
+</div>
+
+<div class="box" style="margin-top:20px">
+<h2>دارایی‌ها</h2>
+<input id="name" placeholder="نام">
+<input id="type" placeholder="نوع">
+<input id="price" placeholder="قیمت">
+<button onclick="addAsset()">ثبت</button>
+<table id="assets"></table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
